@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Play | Authentic Pre-Owned iPhone & Gadget Store in Bangladesh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
+                        bn: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blue: '#0066CC',
+                            dark: '#0F172A',
+                            surface: '#F8FAFC',
+                            border: '#E2E8F0',
+                            emerald: '#059669'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            -webkit-font-smoothing: antialiased;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .product-card {
+            transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.06), 0 4px 10px -3px rgba(15, 23, 42, 0.04);
+            border-color: #CBD5E1;
+        }
+        @media print {
+            body * {
+                visibility: hidden;
+            }
+            #printable-memo, #printable-memo * {
+                visibility: visible;
+            }
+            #printable-memo {
+                position: fixed;
+                left: 0;
+                top: 0;
+                width: 100%;
+                background: white;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-900 selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-900 text-slate-100 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Outlets Open Today (10:30 AM – 8:30 PM)
+                </span>
+                <span class="text-slate-500 hidden md:inline">|</span>
+                <span class="hidden md:inline text-slate-300">Bashundhara City & Chattogram Finlay Square</span>
+            </div>
+            <div class="flex items-center gap-4 text-slate-300">
+                <span>EMI Available (28 Banks, up to 36 Months)</span>
+                <span class="text-slate-600">•</span>
+                <a href="#exchange-section" class="text-white font-medium underline decoration-slate-500 hover:decoration-white transition">Exchange Your Old iPhone</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-4">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2.5 shrink-0 group">
+                    <div class="w-9 h-9 rounded-xl bg-slate-900 flex items-center justify-center text-white shadow-sm group-hover:bg-[#0066CC] transition-colors">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.3c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1.01 2.96 1.07.08 2.16-.53 2.83-1.34z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="font-extrabold text-lg tracking-tight text-slate-900">Apple Play</span>
+                            <span class="text-[10px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">BD</span>
+                        </div>
+                        <p class="text-[11px] text-slate-500 leading-none hidden sm:block">Certified Pre-Owned & Gadgets</p>
+                    </div>
+                </a>
+
+                <!-- Search Input (Desktop) -->
+                <div class="flex-1 max-w-md hidden md:block">
+                    <div class="relative">
+                        <input type="text" id="desktopSearch" placeholder="Search model, storage or variant (e.g., 15 Pro, LL/A, 256GB)..." 
+                            class="w-full pl-10 pr-4 py-2 text-sm bg-slate-100 border border-transparent rounded-xl focus:bg-white focus:border-slate-300 focus:outline-none transition placeholder:text-slate-400">
+                        <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Right Actions -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button onclick="openAdminModal()" class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-[#0066CC] rounded-xl transition">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <span>Admin</span>
+                    </button>
+
+                    <button onclick="openWarrantyModal()" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200/70 rounded-xl transition">
+                        <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                        Warranty
+                    </button>
+
+                    <!-- Wishlist Toggle -->
+                    <button onclick="toggleWishlistFilter()" id="wishlistHeaderBtn" title="Saved Devices" class="relative p-2.5 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                        <span id="wishlistBadge" class="hidden absolute -top-1 -right-1 w-4 h-4 rounded-full bg-rose-600 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+                    </button>
+
+                    <!-- Booking Bag Button -->
+                    <button onclick="toggleCartDrawer(true)" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition shadow-sm">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                        <span class="hidden sm:inline">Booking Bag</span>
+                        <span id="cartCountBadge" class="px-1.5 py-0.5 text-[11px] font-bold rounded-md bg-[#0066CC] text-white">0</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Search -->
+            <div class="pb-3 md:hidden">
+                <div class="relative">
+                    <input type="text" id="mobileSearch" placeholder="Search iPhone model, GB, or LL/A, ZP/A..." 
+                        class="w-full pl-9 pr-4 py-2 text-sm bg-slate-100 border border-slate-200 rounded-xl focus:bg-white focus:border-slate-300 focus:outline-none">
+                    <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+
+        <!-- Compact Split Hero Showcase -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            <!-- Left: Featured Deal of the Day Card -->
+            <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-5 sm:p-7 flex flex-col justify-between shadow-sm relative overflow-hidden">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-lg bg-blue-50 border border-blue-100 text-[#0066CC] text-xs font-bold">
+                        <span>★ TODAY'S HOT PICK</span>
+                    </div>
+                </div>
+                <div id="heroFeaturedArea" class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-center my-auto">
+                    <!-- Dynamic Featured Product -->
+                </div>
+            </div>
+
+            <!-- Right: Quick Sell / Exchange Estimator Widget -->
+            <div id="exchange-section" class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 flex flex-col justify-between shadow-sm">
+                <div>
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#0066CC]">Instant Upgrade</span>
+                        <span class="text-xs font-bn font-medium text-slate-500 bg-slate-100 px-2 py-0.5 rounded-md">পুরাতন ফোন এক্সচেঞ্জ অফার</span>
+                    </div>
+                    <h2 class="text-lg font-extrabold text-slate-900">Check Your Old iPhone Exchange Value</h2>
+                    <p class="text-xs text-slate-500 mt-1">Cash memo & NID mandatory. Instant spot valuation at Bashundhara & Chattogram outlets.</p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Current Model</label>
+                            <select id="exModel" onchange="calculateExchange()" class="w-full text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:border-[#0066CC]">
+                                <option value="95000">iPhone 15 Pro Max</option>
+                                <option value="82000">iPhone 15 Pro</option>
+                                <option value="74000" selected>iPhone 14 Pro Max</option>
+                                <option value="63000">iPhone 14 Pro</option>
+                                <option value="54000">iPhone 13 Pro Max</option>
+                                <option value="41000">iPhone 13</option>
+                                <option value="36000">iPhone 12 Pro Max</option>
+                                <option value="23000">iPhone 11</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Storage & Box</label>
+                            <select id="exStorage" onchange="calculateExchange()" class="w-full text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:border-[#0066CC]">
+                                <option value="0">128GB (Device Only)</option>
+                                <option value="3500" selected>128GB (With Box)</option>
+                                <option value="6500">256GB (With Box)</option>
+                                <option value="10000">512GB (With Box)</option>
+                            </select>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-[11px] font-semibold text-slate-600 mb-1">Battery Health & Condition</label>
+                            <select id="exCondition" onchange="calculateExchange()" class="w-full text-xs font-semibold bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 focus:outline-none focus:border-[#0066CC]">
+                                <option value="1.0">Mint Condition (88%+ BH, No Dent/Repair)</option>
+                                <option value="0.92">Good Condition (82%–87% BH, Minor Micro-scratches)</option>
+                                <option value="0.80">Used / Service Battery (Below 80% BH)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 pt-3.5 border-t border-slate-100 flex items-center justify-between gap-3">
+                    <div>
+                        <div class="text-[11px] text-slate-500">Estimated Exchange Value</div>
+                        <div id="exEstimateDisplay" class="text-xl font-extrabold text-emerald-700">৳77,500</div>
+                    </div>
+                    <button onclick="requestExchangeCallback()" class="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold transition">
+                        Lock Quote via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Verification Strip -->
+        <section class="grid grid-cols-2 md:grid-cols-4 gap-3">
+            <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 font-bold text-sm">100%</div>
+                <div>
+                    <div class="text-xs font-bold text-slate-900">Non-Refurbished Units</div>
+                    <div class="text-[11px] text-slate-500">3uTools Green Verified</div>
+                </div>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-blue-50 text-[#0066CC] flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                </div>
+                <div>
+                    <div class="text-xs font-bold text-slate-900">7 Days Replacement</div>
+                    <div class="text-[11px] text-slate-500">Instant unit swap guarantee</div>
+                </div>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                </div>
+                <div>
+                    <div class="text-xs font-bold text-slate-900">Official Cash Memo</div>
+                    <div class="text-[11px] text-slate-500">IMEI matched legal security</div>
+                </div>
+            </div>
+            <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex items-center gap-3">
+                <div class="w-9 h-9 rounded-lg bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                </div>
+                <div>
+                    <div class="text-xs font-bold text-slate-900">Open-Box Courier</div>
+                    <div class="text-[11px] text-slate-500">Check before paying in BD</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inventory Section Header & Filter Pills -->
+        <section class="space-y-4">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                <div>
+                    <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">Ready Stock Pre-Owned iPhones</h2>
+                    <p class="text-xs text-slate-500">Real-time outlet inventory • Prices are fixed & inclusive of Cash Memo</p>
+                </div>
+
+                <!-- Sort Dropdown -->
+                <div class="flex items-center gap-2">
+                    <label for="sortSelect" class="text-xs font-medium text-slate-500">Sort by:</label>
+                    <select id="sortSelect" onchange="renderProducts()" class="text-xs font-semibold bg-white border border-slate-200 rounded-xl px-3 py-2 focus:outline-none focus:border-slate-400">
+                        <option value="featured">Latest Arrivals</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="bh-desc">Battery Health: Highest</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Filter Pills -->
+            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="filterPills">
+                <button data-filter="all" onclick="setFilter('all')" class="filter-pill active px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white whitespace-nowrap transition">
+                    All Stock
+                </button>
+                <button data-filter="promax" onclick="setFilter('promax')" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 whitespace-nowrap transition">
+                    Pro Max Series
+                </button>
+                <button data-filter="under80k" onclick="setFilter('under80k')" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 whitespace-nowrap transition">
+                    Under ৳80,000
+                </button>
+                <button data-filter="fullbox" onclick="setFilter('fullbox')" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 whitespace-nowrap transition">
+                    Full Box Only
+                </button>
+                <button data-filter="highbh" onclick="setFilter('highbh')" class="filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 whitespace-nowrap transition">
+                    90%+ Battery Health
+                </button>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Populated dynamically by JS -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="hidden bg-white border border-slate-200 rounded-2xl p-10 text-center">
+                <p class="text-base font-bold text-slate-800">No matching iPhone found in current stock</p>
+                <p class="text-xs text-slate-500 mt-1">Try clearing filters or search by another storage/variant.</p>
+                <button onclick="resetAllFilters()" class="mt-4 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold">Reset Filters</button>
+            </div>
+        </section>
+
+        <!-- Outlet Locations -->
+        <section class="bg-white border border-slate-200 rounded-2xl p-6 grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+            <div class="space-y-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Visit Our Experience Zones</span>
+                <h3 class="text-lg font-extrabold text-slate-900">Inspect Before You Buy — Live 3uTools Check at Counter</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    Every pre-owned iPhone at Apple Play passes a 32-point hardware diagnostic test. Bring your laptop or check live at our outlet desk before paying a single Taka.
+                </p>
+                <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                        <div class="font-bold text-slate-900">Dhaka Flagship Outlet</div>
+                        <div class="text-slate-600 mt-0.5">Level 4, Block B, Shop 18, Bashundhara City Shopping Complex, Panthapath</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                        <div class="font-bold text-slate-900">Chattogram Branch</div>
+                        <div class="text-slate-600 mt-0.5">3rd Floor, Shop 312, Finlay Square, 2 No. Gate, Chattogram</div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 space-y-3">
+                <h4 class="text-sm font-extrabold text-slate-900">Why Buyers Trust Apple Play BD</h4>
+                <ul class="space-y-2 text-xs text-slate-700">
+                    <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span><strong>No Boosted Battery:</strong> We never sell battery-boosted or tag-on flex repaired devices.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span><strong>Original True Tone & Face ID:</strong> 100% factory display and biometric sensors intact.</span></li>
+                    <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span><span><strong>Nationwide Condition Courier:</strong> ৳2,000 booking advance; pay rest after opening box at hub.</span></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+            <span>© 2026 Apple Play Bangladesh. All rights reserved.</span>
+            <span>Hotline: <strong class="text-slate-900">+880 1711-248910</strong></span>
+        </div>
+    </footer>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl border border-slate-200 max-w-4xl w-full max-h-[92vh] flex flex-col shadow-2xl my-auto">
+            <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900">Admin Panel — Inventory & Bookings</h3>
+                    <p class="text-xs text-slate-500">Saved locally in browser (LocalStorage)</p>
+                </div>
+                <button onclick="closeAdminModal()" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">✕</button>
+            </div>
+
+            <!-- Tabs -->
+            <div class="px-6 pt-3 border-b border-slate-200 flex gap-4 text-xs font-bold">
+                <button id="tabInventory" onclick="switchAdminTab('inventory')" class="pb-3 border-b-2 border-[#0066CC] text-[#0066CC]">Inventory Manager</button>
+                <button id="tabBookings" onclick="switchAdminTab('bookings')" class="pb-3 border-b-2 border-transparent text-slate-500 hover:text-slate-800">Bookings (<span id="bookingCountTab">0</span>)</button>
+            </div>
+
+            <div class="flex-1 overflow-y-auto p-6 space-y-6">
+                <!-- Inventory Tab -->
+                <div id="adminInventorySection" class="space-y-6">
+                    <div class="bg-slate-50 p-5 rounded-xl border border-slate-200">
+                        <h4 class="text-sm font-extrabold text-slate-800 mb-3" id="formTitle">Add New Device</h4>
+                        <form id="productForm" onsubmit="handleProductSubmit(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                            <input type="hidden" id="editId">
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Model Name *</label>
+                                <input type="text" id="model" required placeholder="iPhone 15 Pro Max" class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Storage *</label>
+                                <input type="text" id="storage" required placeholder="256GB" class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Price (BDT) *</label>
+                                <input type="number" id="price" required placeholder="118500" class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Color *</label>
+                                <input type="text" id="color" required placeholder="Natural Titanium" class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Variant *</label>
+                                <input type="text" id="variant" required placeholder="USA (LL/A)" class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Battery Health (%) *</label>
+                                <input type="number" id="batteryHealth" required placeholder="94" class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label class="block text-[11px] font-bold text-slate-700 mb-1">Image URL (optional)</label>
+                                <input type="url" id="imageUrl" placeholder="https://..." class="w-full text-xs p-2.5 rounded-lg border border-slate-300 bg-white">
+                            </div>
+                            <div class="flex items-end gap-2">
+                                <label class="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 mb-2">
+                                    <input type="checkbox" id="hasFullBox" checked class="rounded"> Full Box
+                                </label>
+                            </div>
+                            <div class="sm:col-span-3 flex justify-end gap-2 pt-2">
+                                <button type="button" onclick="resetForm()" class="px-4 py-2 rounded-lg bg-slate-200 text-xs font-bold">Clear</button>
+                                <button type="submit" class="px-5 py-2 rounded-lg bg-[#0066CC] hover:bg-blue-700 text-white text-xs font-bold">Save Device</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="text-sm font-extrabold text-slate-800">Manage Live Inventory (<span id="adminStockCount">0</span>)</h4>
+                            <button onclick="resetToDefaultInventory()" class="text-[11px] font-bold text-rose-600 hover:underline">Reset Default Stock</button>
+                        </div>
+                        <div id="adminProductList" class="divide-y divide-slate-100 border border-slate-200 rounded-xl overflow-hidden bg-white"></div>
+                    </div>
+                </div>
+
+                <!-- Bookings Tab -->
+                <div id="adminBookingsSection" class="hidden space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h4 class="text-sm font-extrabold text-slate-800">Customer Bookings</h4>
+                        <button onclick="clearAllBookings()" class="text-[11px] font-bold text-rose-600 hover:underline">Clear All</button>
+                    </div>
+                    <div id="adminBookingsList" class="space-y-3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail & 3uTools Modal -->
+    <div id="productModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl border border-slate-200 max-w-2xl w-full overflow-hidden shadow-2xl my-auto">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-slate-100">
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">3uTools Verified Unit</span>
+                    <span id="modalUnitCode" class="text-xs text-slate-400 font-mono"></span>
+                </div>
+                <button onclick="closeProductModal()" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">✕</button>
+            </div>
+            <div id="modalBody" class="p-5 sm:p-6 space-y-5 max-h-[82vh] overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- Warranty Policy Modal -->
+    <div id="warrantyModal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl border border-slate-200 max-w-lg w-full p-6 shadow-2xl space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                <h3 class="text-base font-extrabold text-slate-900">Apple Play Warranty & Replacement Policy</h3>
+                <button onclick="closeWarrantyModal()" class="text-slate-400 hover:text-slate-700">✕</button>
+            </div>
+            <div class="space-y-3 text-xs text-slate-600 leading-relaxed">
+                <div class="p-3 rounded-xl bg-emerald-50/70 border border-emerald-200 text-slate-800">
+                    <strong class="text-emerald-800 block mb-0.5">1. 7-Day Full Replacement Guarantee</strong>
+                    If any internal hardware issue appears within 7 days of purchase, we replace the unit immediately.
+                </div>
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                    <strong class="text-slate-900 block mb-0.5">2. 1-Year Free Service Warranty</strong>
+                    Free software troubleshooting and technician service charge waiver for 12 months.
+                </div>
+            </div>
+            <button onclick="closeWarrantyModal()" class="w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold">Understood</button>
+        </div>
+    </div>
+
+    <!-- Booking Bag Drawer -->
+    <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-slate-900/50 backdrop-blur-xs flex justify-end">
+        <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl border-l border-slate-200">
+            <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between">
+                <div>
+                    <h3 class="text-base font-extrabold text-slate-900">Your Booking Bag</h3>
+                    <p class="text-[11px] text-slate-500">Reserve for Store Pickup or Nationwide Courier</p>
+                </div>
+                <button onclick="toggleCartDrawer(false)" class="p-2 rounded-xl hover:bg-slate-100 text-slate-500">✕</button>
+            </div>
+            <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-5 space-y-4"></div>
+            <div id="cartFooter" class="p-5 border-t border-slate-200 bg-slate-50 space-y-3"></div>
+        </div>
+    </div>
+
+    <!-- Cash Memo Modal -->
+    <div id="memoModal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl space-y-4 my-auto">
+            <div id="printable-memo" class="border border-slate-300 rounded-xl p-5 space-y-4 text-xs">
+                <div class="flex items-start justify-between border-b border-slate-200 pb-3">
+                    <div>
+                        <div class="font-extrabold text-lg text-slate-900">APPLE PLAY BD</div>
+                        <div class="text-[11px] text-slate-500">Level 4, Block B, Shop 18, Bashundhara City, Dhaka</div>
+                        <div class="text-[11px] text-slate-500">Hotline: +880 1711-248910</div>
+                    </div>
+                    <div class="text-right">
+                        <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold text-[10px]">BOOKING MEMO</span>
+                        <div id="memoInvoiceNo" class="font-mono font-bold text-slate-800 mt-1"></div>
+                        <div id="memoDate" class="text-[11px] text-slate-500"></div>
+                    </div>
+                </div>
+                <div id="memoCustomerInfo" class="grid grid-cols-2 gap-2 bg-slate-50 p-3 rounded-lg border border-slate-200/70"></div>
+                <div id="memoItemsList" class="divide-y divide-slate-200"></div>
+                <div id="memoTotals" class="border-t border-slate-300 pt-3 space-y-1 text-right"></div>
+            </div>
+            <div class="flex items-center gap-2.5">
+                <button onclick="window.print()" class="flex-1 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-bold text-slate-800">Print / Save PDF</button>
+                <button onclick="closeMemoModal()" class="flex-1 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span id="toastMessage"></span>
+    </div>
+
+    <script>
+        const defaultPhones = [
+            {
+                id: 'ap-16pm-256', unitCode: 'AP-16PM-104', model: 'iPhone 16 Pro Max', storage: '256GB', color: 'Desert Titanium',
+                variant: 'USA (LL/A)', simType: 'Dual eSIM', batteryHealth: 99, cycleCount: 38, condition: 'Mint 99.5%',
+                boxStatus: 'Full Box + Original Cable', hasFullBox: true, isProMax: true, price: 138500, marketPrice: 168000,
+                imeiLast4: '8921', waterSeal: 'Intact (Factory)',
+                image: 'https://images.unsplash.com/photo-1727093493864-0bcbd16c7e6d?auto=format&fit=crop&w=500&q=80',
+                notes: 'Used only 1.5 months. Zero scratch, active Apple official warranty remaining.'
+            },
+            {
+                id: 'ap-15pm-256', unitCode: 'AP-15PM-892', model: 'iPhone 15 Pro Max', storage: '256GB', color: 'Natural Titanium',
+                variant: 'USA (LL/A)', simType: 'Dual eSIM', batteryHealth: 94, cycleCount: 162, condition: 'Mint 99%',
+                boxStatus: 'Full Box + Original Cable', hasFullBox: true, isProMax: true, price: 118500, marketPrice: 152000,
+                imeiLast4: '4410', waterSeal: 'Intact (Factory)',
+                image: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=500&q=80',
+                notes: '100% authentic parts, never opened. Frame & camera rings completely spotless.'
+            },
+            {
+                id: 'ap-15p-128', unitCode: 'AP-15P-319', model: 'iPhone 15 Pro', storage: '128GB', color: 'Blue Titanium',
+                variant: 'Singapore (ZP/A)', simType: 'Physical Nano + eSIM', batteryHealth: 92, cycleCount: 215, condition: 'Super Fresh 98%',
+                boxStatus: 'Full Box + Cable', hasFullBox: true, isProMax: false, price: 102000, marketPrice: 135000,
+                imeiLast4: '7732', waterSeal: 'Intact (Factory)',
+                image: 'https://images.unsplash.com/photo-1696446701796-da61225697cc?auto=format&fit=crop&w=500&q=80',
+                notes: 'Singapore physical SIM variant. 3uTools all-green score.'
+            },
+            {
+                id: 'ap-14pm-256', unitCode: 'AP-14PM-502', model: 'iPhone 14 Pro Max', storage: '256GB', color: 'Deep Purple',
+                variant: 'Japan (J/A)', simType: 'Physical Nano + eSIM', batteryHealth: 89, cycleCount: 340, condition: 'Super Fresh 97%',
+                boxStatus: 'Full Box + Cash Memo', hasFullBox: true, isProMax: true, price: 94500, marketPrice: 128000,
+                imeiLast4: '1198', waterSeal: 'Intact (Factory)',
+                image: 'https://images.unsplash.com/photo-1663499482523-1c0c1bae4ce1?auto=format&fit=crop&w=500&q=80',
+                notes: 'Camera shutter sound turns off automatically outside Japan. Original battery.'
+            },
+            {
+                id: 'ap-13-128', unitCode: 'AP-13-774', model: 'iPhone 13', storage: '128GB', color: 'Midnight',
+                variant: 'USA (LL/A)', simType: 'Physical Nano + eSIM', batteryHealth: 91, cycleCount: 270, condition: 'Mint 98.5%',
+                boxStatus: 'Full Box + Cable', hasFullBox: true, isProMax: false, price: 53500, marketPrice: 76000,
+                imeiLast4: '3329', waterSeal: 'Intact (Factory)',
+                image: 'https://images.unsplash.com/photo-1632633173522-47456de71b76?auto=format&fit=crop&w=500&q=80',
+                notes: 'Best value daily driver. High 91% authentic battery health.'
+            }
+        ];
+
+        let phones = JSON.parse(localStorage.getItem('appleplay_inventory')) || defaultPhones;
+        let bookings = JSON.parse(localStorage.getItem('appleplay_bookings')) || [];
+        let currentFilter = 'all';
+        let searchQuery = '';
+        let wishlist = new Set();
+        let showWishlistOnly = false;
+        let cart = [];
+
+        function saveInventory() {
+            localStorage.setItem('appleplay_inventory', JSON.stringify(phones));
+            renderHero();
+            renderProducts();
+            renderAdminProducts();
+        }
+
+        function saveBookings() {
+            localStorage.setItem('appleplay_bookings', JSON.stringify(bookings));
+            renderAdminBookings();
+        }
+
+        function formatBDT(amount) {
+            return '৳' + Number(amount).toLocaleString('en-IN');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('hidden');
+            clearTimeout(window.toastTimer);
+            window.toastTimer = setTimeout(() => toast.classList.add('hidden'), 2600);
+        }
+
+        function renderHero() {
+            const heroArea = document.getElementById('heroFeaturedArea');
+            const featured = phones[1] || phones[0];
+            if (!featured) {
+                heroArea.innerHTML = '<div class="col-span-12 text-center text-xs text-slate-500">Add a product from Admin Panel to feature here.</div>';
+                return;
+            }
+            heroArea.innerHTML = `
+                <div class="sm:col-span-5 flex justify-center">
+                    <div class="w-44 h-52 sm:w-full sm:h-56 rounded-2xl bg-slate-50 border border-slate-100 p-3 flex items-center justify-center relative">
+                        <img src="${featured.image}" onerror="this.src='https://placehold.co/400x460/F1F5F9/0F172A?text=iPhone'" alt="${featured.model}" class="max-h-full w-auto object-contain rounded-xl">
+                        <span class="absolute bottom-2.5 left-2.5 bg-white/95 px-2 py-0.5 rounded-md text-[11px] font-bold text-emerald-700 border border-emerald-200">3uTools 100%</span>
+                    </div>
+                </div>
+                <div class="sm:col-span-7 space-y-3">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Apple Pre-Owned Flagship</p>
+                        <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-0.5">${featured.model} <span class="text-slate-500 font-semibold text-lg">${featured.storage}</span></h1>
+                        <p class="text-sm text-slate-600 mt-1">${featured.color} • ${featured.variant}</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 pt-1">
+                        <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-semibold">🔋 ${featured.batteryHealth}% BH</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">${featured.hasFullBox ? '📦 Full Box' : '📄 Cash Memo'}</span>
+                    </div>
+                    <div class="pt-2 border-t border-slate-100 flex flex-wrap items-end justify-between gap-4">
+                        <div>
+                            <div class="text-xs text-slate-400 line-through">Market New: ${formatBDT(featured.marketPrice || Math.round(featured.price * 1.25))}</div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-slate-900">${formatBDT(featured.price)}</div>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="openProductModal('${featured.id}')" class="px-3.5 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-bold">Details</button>
+                            <button onclick="addToCart('${featured.id}')" class="px-4 py-2.5 rounded-xl bg-[#0066CC] hover:bg-blue-700 text-white text-xs font-bold">Book Device</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('productGrid');
+            const empty = document.getElementById('emptyState');
+            const sortVal = document.getElementById('sortSelect').value;
+
+            let filtered = phones.filter(phone => {
+                if (showWishlistOnly && !wishlist.has(phone.id)) return false;
+                if (currentFilter === 'promax' && !phone.model.toLowerCase().includes('pro max')) return false;
+                if (currentFilter === 'under80k' && phone.price >= 80000) return false;
+                if (currentFilter === 'fullbox' && !phone.hasFullBox) return false;
+                if (currentFilter === 'highbh' && phone.batteryHealth < 90) return false;
+                if (searchQuery.trim() !== '') {
+                    const q = searchQuery.toLowerCase();
+                    if (!`${phone.model} ${phone.storage} ${phone.color} ${phone.variant}`.toLowerCase().includes(q)) return false;
+                }
+                return true;
+            });
+
+            if (sortVal === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+            if (sortVal === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+            if (sortVal === 'bh-desc') filtered.sort((a, b) => b.batteryHealth - a.batteryHealth);
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                empty.classList.remove('hidden');
+                return;
+            }
+            empty.classList.add('hidden');
+            grid.innerHTML = filtered.map(phone => {
+                const isSaved = wishlist.has(phone.id);
+                const bhColor = phone.batteryHealth >= 90 ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-amber-50 text-amber-800 border-amber-200';
+                return `
+                <article class="product-card bg-white rounded-2xl border border-slate-200 p-4 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-[11px] font-bold">${phone.condition || 'Mint 99%'}</span>
+                            <div class="flex items-center gap-1.5">
+                                <span class="px-2 py-0.5 rounded-md bg-blue-50 text-[#0066CC] border border-blue-100 text-[11px] font-bold">${phone.variant}</span>
+                                <button onclick="toggleWishlist('${phone.id}')" class="p-1.5 rounded-lg border border-slate-200 ${isSaved ? 'text-rose-600 bg-rose-50 border-rose-200' : 'text-slate-400'}">
+                                    <svg class="w-3.5 h-3.5" fill="${isSaved ? 'currentColor' : 'none'}" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div onclick="openProductModal('${phone.id}')" class="cursor-pointer relative h-48 rounded-xl bg-slate-50 border border-slate-100 p-3 flex items-center justify-center mb-3.5">
+                            <img src="${phone.image}" onerror="this.src='https://placehold.co/400x400/F1F5F9/0F172A?text=iPhone'" alt="${phone.model}" class="max-h-full w-auto object-contain rounded-lg">
+                        </div>
+                        <h3 onclick="openProductModal('${phone.id}')" class="cursor-pointer text-base font-extrabold text-slate-900 hover:text-[#0066CC]">${phone.model} <span class="text-slate-500 font-semibold">(${phone.storage})</span></h3>
+                        <p class="text-xs text-slate-500 mt-0.5 mb-3">${phone.color}</p>
+                        <div class="flex flex-wrap gap-1.5 mb-4">
+                            <span class="px-2 py-1 rounded-lg border text-[11px] font-bold ${bhColor}">🔋 ${phone.batteryHealth}% BH</span>
+                            <span class="px-2 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700 text-[11px] font-semibold">${phone.hasFullBox ? '📦 Full Box' : '📄 Cash Memo'}</span>
+                        </div>
+                    </div>
+                    <div class="pt-3 border-t border-slate-100">
+                        <div class="flex items-baseline justify-between mb-3">
+                            <span class="text-lg font-extrabold text-slate-900">${formatBDT(phone.price)}</span>
+                            <span class="text-[10px] font-semibold text-slate-500">EMI ${formatBDT(Math.round(phone.price / 12))}/mo</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button onclick="openProductModal('${phone.id}')" class="py-2 px-3 rounded-xl border border-slate-200 hover:bg-slate-50 text-xs font-bold text-slate-700">Check Report</button>
+                            <button onclick="addToCart('${phone.id}')" class="py-2 px-3 rounded-xl bg-slate-900 hover:bg-[#0066CC] text-white text-xs font-bold">Book Now</button>
+                        </div>
+                    </div>
+                </article>`;
+            }).join('');
+        }
+
+        function setFilter(filter) {
+            currentFilter = filter;
+            showWishlistOnly = false;
+            document.querySelectorAll('.filter-pill').forEach(btn => {
+                btn.className = btn.dataset.filter === filter
+                    ? 'filter-pill active px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 text-white whitespace-nowrap transition'
+                    : 'filter-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 whitespace-nowrap transition';
+            });
+            renderProducts();
+        }
+
+        function resetAllFilters() {
+            searchQuery = '';
+            document.getElementById('desktopSearch').value = '';
+            document.getElementById('mobileSearch').value = '';
+            setFilter('all');
+        }
+
+        ['desktopSearch', 'mobileSearch'].forEach(id => {
+            document.getElementById(id).addEventListener('input', e => {
+                searchQuery = e.target.value;
+                renderProducts();
+            });
+        });
+
+        function toggleWishlist(id) {
+            wishlist.has(id) ? wishlist.delete(id) : wishlist.add(id);
+            const badge = document.getElementById('wishlistBadge');
+            badge.textContent = wishlist.size;
+            badge.classList.toggle('hidden', wishlist.size === 0);
+            renderProducts();
+        }
+
+        function toggleWishlistFilter() {
+            showWishlistOnly = !showWishlistOnly;
+            renderProducts();
+        }
+
+        // Admin Panel Functions
+        function openAdminModal() {
+            document.getElementById('adminModal').classList.remove('hidden');
+            renderAdminProducts();
+            renderAdminBookings();
+        }
+        function closeAdminModal() { document.getElementById('adminModal').classList.add('hidden'); }
+
+        function switchAdminTab(tab) {
+            const isInv = tab === 'inventory';
+            document.getElementById('adminInventorySection').classList.toggle('hidden', !isInv);
+            document.getElementById('adminBookingsSection').classList.toggle('hidden', isInv);
+            document.getElementById('tabInventory').className = isInv ? 'pb-3 border-b-2 border-[#0066CC] text-[#0066CC]' : 'pb-3 border-b-2 border-transparent text-slate-500';
+            document.getElementById('tabBookings').className = !isInv ? 'pb-3 border-b-2 border-[#0066CC] text-[#0066CC]' : 'pb-3 border-b-2 border-transparent text-slate-500';
+        }
+
+        function renderAdminProducts() {
+            document.getElementById('adminStockCount').textContent = phones.length;
+            const container = document.getElementById('adminProductList');
+            container.innerHTML = phones.map(p => `
+                <div class="px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+                    <div>
+                        <span class="font-bold text-slate-900">${p.model} (${p.storage})</span>
+                        <span class="text-slate-500 ml-2">${p.color} • ${p.variant} • ${p.batteryHealth}% BH</span>
+                        <div class="font-bold text-[#0066CC] mt-0.5">${formatBDT(p.price)}</div>
+                    </div>
+                    <div class="flex gap-2">
+                        <button onclick="editProduct('${p.id}')" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-600 text-white rounded-lg font-bold">Edit</button>
+                        <button onclick="deleteProduct('${p.id}')" class="px-3 py-1.5 bg-rose-600 hover:bg-rose-700 text-white rounded-lg font-bold">Delete</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function handleProductSubmit(e) {
+            e.preventDefault();
+            const editId = document.getElementById('editId').value;
+            const imgInput = document.getElementById('imageUrl').value.trim();
+            const existing = editId ? phones.find(p => p.id === editId) : null;
+            const newPhone = {
+                id: editId || 'ap-' + Date.now(),
+                unitCode: existing ? existing.unitCode : 'AP-' + Math.floor(100 + Math.random() * 900),
+                model: document.getElementById('model').value.trim(),
+                storage: document.getElementById('storage').value.trim(),
+                price: Number(document.getElementById('price').value),
+                marketPrice: Math.round(Number(document.getElementById('price').value) * 1.25),
+                color: document.getElementById('color').value.trim(),
+                variant: document.getElementById('variant').value.trim(),
+                batteryHealth: Number(document.getElementById('batteryHealth').value),
+                hasFullBox: document.getElementById('hasFullBox').checked,
+                boxStatus: document.getElementById('hasFullBox').checked ? 'Full Box + Cable' : 'Device + Cash Memo',
+                image: imgInput || (existing ? existing.image : 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=500&q=80'),
+                condition: existing ? existing.condition : 'Mint 99%',
+                simType: existing ? existing.simType : 'Physical + eSIM',
+                cycleCount: existing ? existing.cycleCount : 150,
+                waterSeal: 'Intact (Factory)',
+                imeiLast4: existing ? existing.imeiLast4 : String(Math.floor(1000 + Math.random() * 9000)),
+                notes: existing ? existing.notes : 'Verified authentic unit added via Admin Panel.'
+            };
+            if (editId) {
+                phones = phones.map(p => p.id === editId ? newPhone : p);
+                showToast('Device updated successfully');
+            } else {
+                phones.unshift(newPhone);
+                showToast('New device added to live catalog');
+            }
+            saveInventory();
+            resetForm();
+        }
+
+        function editProduct(id) {
+            const p = phones.find(x => x.id === id);
+            if (!p) return;
+            document.getElementById('formTitle').textContent = 'Edit Device: ' + p.model;
+            document.getElementById('editId').value = p.id;
+            document.getElementById('model').value = p.model;
+            document.getElementById('storage').value = p.storage;
+            document.getElementById('price').value = p.price;
+            document.getElementById('color').value = p.color;
+            document.getElementById('variant').value = p.variant;
+            document.getElementById('batteryHealth').value = p.batteryHealth;
+            document.getElementById('imageUrl').value = p.image || '';
+            document.getElementById('hasFullBox').checked = !!p.hasFullBox;
+        }
+
+        function deleteProduct(id) {
+            phones = phones.filter(x => x.id !== id);
+            saveInventory();
+            showToast('Device deleted');
+        }
+
+        function resetForm() {
+            document.getElementById('productForm').reset();
+            document.getElementById('editId').value = '';
+            document.getElementById('formTitle').textContent = 'Add New Device';
+        }
+
+        function resetToDefaultInventory() {
+            phones = [...defaultPhones];
+            saveInventory();
+            showToast('Default inventory restored');
+        }
+
+        function renderAdminBookings() {
+            document.getElementById('bookingCountTab').textContent = bookings.length;
+            const list = document.getElementById('adminBookingsList');
+            if (bookings.length === 0) {
+                list.innerHTML = '<div class="text-center py-8 text-xs text-slate-500 border border-dashed border-slate-300 rounded-xl">No bookings yet. Bookings placed from the bag will appear here.</div>';
+                return;
+            }
+            list.innerHTML = bookings.map(b => `
+                <div class="p-4 rounded-xl border border-slate-200 bg-slate-50 text-xs space-y-1.5">
+                    <div class="flex justify-between font-bold text-slate-900">
+                        <span>${b.invoice} — ${b.customerName} (${b.phone})</span>
+                        <span class="text-[#0066CC]">${formatBDT(b.total)}</span>
+                    </div>
+                    <div class="text-slate-600">${b.items.map(i => `${i.model} (${i.storage})`).join(', ')}</div>
+                    <div class="text-[11px] text-slate-500">${b.delivery} • ${b.payment} • ${b.date}</div>
+                </div>
+            `).join('');
+        }
+
+        function clearAllBookings() {
+            bookings = [];
+            saveBookings();
+            showToast('All bookings cleared');
+        }
+
+        // Product Modal
+        function openProductModal(id) {
+            const phone = phones.find(p => p.id === id);
+            if (!phone) return;
+            document.getElementById('modalUnitCode').textContent = `${phone.unitCode} • IMEI: ***${phone.imeiLast4}`;
+            document.getElementById('modalBody').innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+                    <div class="sm:col-span-5 bg-slate-50 border border-slate-200 rounded-xl p-4 flex justify-center">
+                        <img src="${phone.image}" onerror="this.src='https://placehold.co/350x350/F1F5F9/0F172A?text=iPhone'" class="max-h-48 object-contain rounded-lg">
+                    </div>
+                    <div class="sm:col-span-7 space-y-2">
+                        <div class="text-xs font-bold text-[#0066CC]">${phone.variant} • ${phone.condition}</div>
+                        <h3 class="text-xl font-extrabold text-slate-900">${phone.model} (${phone.storage})</h3>
+                        <div class="text-2xl font-extrabold text-slate-900">${formatBDT(phone.price)}</div>
+                        <p class="text-xs text-slate-600 bg-slate-50 p-2.5 rounded-lg border border-slate-200">${phone.notes || ''}</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <div><div class="text-[10px] text-slate-400">Battery Health</div><div class="font-bold text-emerald-700">${phone.batteryHealth}%</div></div>
+                    <div><div class="text-[10px] text-slate-400">True Tone</div><div class="font-bold text-emerald-700">Active / Original</div></div>
+                    <div><div class="text-[10px] text-slate-400">Face ID</div><div class="font-bold text-emerald-700">100% Working</div></div>
+                </div>
+                <button onclick="addToCart('${phone.id}'); closeProductModal();" class="w-full py-3 rounded-xl bg-[#0066CC] hover:bg-blue-700 text-white text-xs font-bold">Add to Booking Bag</button>
+            `;
+            document.getElementById('productModal').classList.remove('hidden');
+        }
+        function closeProductModal() { document.getElementById('productModal').classList.add('hidden'); }
+        function openWarrantyModal() { document.getElementById('warrantyModal').classList.remove('hidden'); }
+        function closeWarrantyModal() { document.getElementById('warrantyModal').classList.add('hidden'); }
+
+        // Exchange Calculator
+        function calculateExchange() {
+            const base = parseInt(document.getElementById('exModel').value, 10);
+            const bonus = parseInt(document.getElementById('exStorage').value, 10);
+            const mult = parseFloat(document.getElementById('exCondition').value);
+            document.getElementById('exEstimateDisplay').textContent = formatBDT(Math.round(((base + bonus) * mult) / 500) * 500);
+        }
+        function requestExchangeCallback() {
+            const modelText = document.getElementById('exModel').options[document.getElementById('exModel').selectedIndex].text;
+            const est = document.getElementById('exEstimateDisplay').textContent;
+            window.open(`https://wa.me/8801711248910?text=${encodeURIComponent(`Assalamu Alaikum Apple Play BD, I want to exchange my ${modelText}. Estimated value: ${est}.`)}`, '_blank');
+        }
+
+        // Cart
+        function addToCart(id) {
+            const phone = phones.find(p => p.id === id);
+            if (!phone) return;
+            if (cart.some(i => i.id === id)) { showToast('Already in bag'); toggleCartDrawer(true); return; }
+            cart.push(phone);
+            updateCartUI();
+            showToast(`${phone.model} added to bag`);
+        }
+        function removeFromCart(id) { cart = cart.filter(i => i.id !== id); updateCartUI(); }
+        function toggleCartDrawer(open) {
+            const drawer = document.getElementById('cartDrawer');
+            if (open) { updateCartUI(); drawer.classList.remove('hidden'); } else { drawer.classList.add('hidden'); }
+        }
+        function updateCartUI() {
+            document.getElementById('cartCountBadge').textContent = cart.length;
+            const container = document.getElementById('cartItemsContainer');
+            const footer = document.getElementById('cartFooter');
+            if (cart.length === 0) {
+                container.innerHTML = '<div class="text-center py-12 text-xs text-slate-500">Your booking bag is empty.</div>';
+                footer.innerHTML = '<button onclick="toggleCartDrawer(false)" class="w-full py-2.5 rounded-xl bg-slate-900 text-white text-xs font-bold">Browse Stock</button>';
+                return;
+            }
+            const subtotal = cart.reduce((s, i) => s + i.price, 0);
+            container.innerHTML = `
+                <div class="space-y-3">${cart.map(i => `
+                    <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+                        <div class="flex-1 text-xs"><div class="font-bold">${i.model} (${i.storage})</div><div class="text-[#0066CC] font-bold">${formatBDT(i.price)}</div></div>
+                        <button onclick="removeFromCart('${i.id}')" class="text-xs text-rose-600 font-bold">Remove</button>
+                    </div>`).join('')}
+                </div>
+                <div class="pt-3 border-t border-slate-200 space-y-2.5">
+                    <input type="text" id="custName" placeholder="Full Name" class="w-full text-xs border border-slate-200 rounded-xl px-3 py-2">
+                    <input type="tel" id="custPhone" placeholder="Mobile Number" class="w-full text-xs border border-slate-200 rounded-xl px-3 py-2">
+                    <select id="deliveryMethod" class="w-full text-xs border border-slate-200 rounded-xl px-3 py-2">
+                        <option value="Bashundhara City Outlet Pickup (Free)">Bashundhara City Outlet Pickup (Free)</option>
+                        <option value="Chattogram Finlay Square Pickup (Free)">Chattogram Finlay Square Pickup (Free)</option>
+                        <option value="Steadfast Open-Box Courier (৳250)">Steadfast Open-Box Courier (৳250)</option>
+                    </select>
+                    <select id="paymentMethod" class="w-full text-xs border border-slate-200 rounded-xl px-3 py-2">
+                        <option value="Pay at Outlet">Pay at Outlet</option>
+                        <option value="Open-Box Cash on Delivery">Open-Box Cash on Delivery</option>
+                    </select>
+                </div>
+            `;
+            footer.innerHTML = `
+                <div class="flex justify-between text-xs font-bold"><span>Total</span><span>${formatBDT(subtotal)}</span></div>
+                <button onclick="confirmDemoBooking()" class="w-full py-3 rounded-xl bg-[#0066CC] hover:bg-blue-700 text-white text-xs font-bold">Confirm Booking & Cash Memo</button>
+            `;
+        }
+
+        function confirmDemoBooking() {
+            const name = document.getElementById('custName').value.trim() || 'Valued Customer';
+            const phone = document.getElementById('custPhone').value.trim() || '01711-XXXXXX';
+            const delivery = document.getElementById('deliveryMethod').value;
+            const payment = document.getElementById('paymentMethod').value;
+            const total = cart.reduce((s, i) => s + i.price, 0);
+            const invoice = '#INV-AP-' + Math.floor(1000 + Math.random() * 9000);
+            const date = new Date().toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+
+            bookings.unshift({ invoice, customerName: name, phone, delivery, payment, total, date, items: [...cart] });
+            saveBookings();
+
+            document.getElementById('memoInvoiceNo').textContent = invoice;
+            document.getElementById('memoDate').textContent = `Date: ${date}`;
+            document.getElementById('memoCustomerInfo').innerHTML = `
+                <div><div class="text-[10px] text-slate-400">Customer</div><div class="font-bold">${name}</div></div>
+                <div><div class="text-[10px] text-slate-400">Phone</div><div class="font-bold">${phone}</div></div>
+                <div><div class="text-[10px] text-slate-400">Delivery</div><div class="font-semibold">${delivery}</div></div>
+                <div><div class="text-[10px] text-slate-400">Payment</div><div class="font-semibold">${payment}</div></div>
+            `;
+            document.getElementById('memoItemsList').innerHTML = cart.map(i => `
+                <div class="py-2 flex justify-between"><span class="font-bold">${i.model} (${i.storage})</span><span class="font-bold">${formatBDT(i.price)}</span></div>
+            `).join('');
+            document.getElementById('memoTotals').innerHTML = `<div class="text-sm font-extrabold">Net Payable: ${formatBDT(total)}</div>`;
+
+            toggleCartDrawer(false);
+            document.getElementById('memoModal').classList.remove('hidden');
+            cart = [];
+            updateCartUI();
+        }
+        function closeMemoModal() { document.getElementById('memoModal').classList.add('hidden'); }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderHero();
+            renderProducts();
+            renderAdminBookings();
+            calculateExchange();
+        });
+    </script>
+</body>
+</html>
